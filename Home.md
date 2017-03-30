@@ -1,1 +1,3 @@
-Welcome to the cots wiki!
+# Aim
+
+# General description
