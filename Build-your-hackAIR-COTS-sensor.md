@@ -6,7 +6,7 @@
 3. One Butter knife
 4. Commonly Used Thread
 5. Mobile macro lens of x6 or greater magnification
-6. Counter weight (batteries, paper clippers etc.)
+6. Counter weight (batteries, paper clippers, coins etc.)
 
 ## where to buy
 1. Local supermarket
