@@ -1,6 +1,6 @@
-# what is computer vision 
+# What is computer vision 
 
 
-# which algorithms hackAIR COTS sensor uses
+# Which algorithms hackAIR COTS sensor uses
 
 
