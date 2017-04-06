@@ -1,3 +1,5 @@
 # Aim
+Through the hackAir COTS sensor, we aim to create a low-cost sensor, which will provide a reliable qualitative measurement regarding the outdoor air pollution using only, commercially available off-the-shelf products.
 
 # General description
+During the resent years, collective awareness regarding air quality issues has risen amongst the Europeans. Citizens across Europe, feel misinformed regarding air quality issues in their country. The hackAir COTS sensor aims to provide an answer to those worries. Built with low cost, commercially available off-the-shelf products is an easy to use module, designed to provide reliable measurements about the concentration of air pollutants.
