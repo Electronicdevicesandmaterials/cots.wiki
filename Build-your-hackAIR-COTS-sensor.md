@@ -1,5 +1,5 @@
 # How to build your COTS hackAIR sensor
-## what you will need
+## What you will need
 
 1. A used carton of milk
 2. One small jar of petroleum jelly
@@ -8,11 +8,11 @@
 5. Mobile macro lens of x6 or greater magnification
 6. Counter weight (batteries, paper clippers, coins etc.)
 
-## where to buy
+## Where to buy
 1. Local supermarket
 2. Online
 
-## how to assemble
+## How to assemble
 1. Get an empty carton of milk, clean it and let it dry.
 2. Cut square pieces with dimensions 5cm x 5cm.
 3. Bend the surface slightly outward, along the diagonal axis of your choice.
@@ -21,7 +21,7 @@
 6. At the lower left corner, adjust a counter weight (batteries, paper clippers, coins etc).
 7. Apply the small amount of petroleum jelly on the test surface using the previously mentioned butter knife.
 
-## where should I place my sensor
+## Where should I place my sensor
 
 Place the sensor at your balcony or outside your window. Make sure the test surface (the one with the petroleum jelly), is facing towards the general wind direction.
 
