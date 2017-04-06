@@ -30,4 +30,5 @@ Place the sensor at your balcony or outside your window. Make sure the test surf
 After 24 hours of constant exposure, retrieve the sensor. Place the aforementioned macro lens on top of the two small dot, you previously drew. Let your mobile adjust the focus of its camera and capture your image.
  
 # How to upload your image
-....
+
+...
