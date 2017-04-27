@@ -1,3 +1,5 @@
+![](http://i.imgur.com/Gk8bIz3.png)
+
 # Aim
 Through the hackAir COTS sensor, we aim to create a low-cost sensor, which will provide a reliable qualitative measurement regarding the outdoor air pollution using only, commercially available off-the-shelf products.
 
