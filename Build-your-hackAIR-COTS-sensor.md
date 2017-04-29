@@ -19,7 +19,7 @@
 4. On the same diagonal axis draw two small dots with a tip of a pen, near the centre of the test surface.
 5. Pierce the upper right corner and put a thread through it.
 6. At the lower left corner, adjust a counter weight (batteries, paper clippers, coins etc).
-7. Apply the small amount of petroleum jelly on the test surface using the previously mentioned butter knife.
+7. Apply asmall amount of petroleum jelly on the test surface using the aforementioned butter knife.
 
 ## Where should I place my sensor
 
