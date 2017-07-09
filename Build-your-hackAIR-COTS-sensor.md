@@ -24,12 +24,13 @@
 ## Where should I place my sensor
 
 Place the sensor at your balcony or outside your window. Make sure the test surface (the one with the petroleum jelly), is facing towards the general wind direction. For better results, it is recommended to keep the hackAir COTS sensor dry, and the test surface clean before the application of petroleum jelly. 
-
+![](http://i.imgur.com/fZdPowh.png)
 
 ## How to capture your image 
 
 After 24 hours of constant exposure, retrieve the sensor. Place the aforementioned macro lens on top of the two small dots, you previously drew. Let your mobile adjust the focus of its camera and capture your image. Use flash if necessary.
- 
+
+![](http://i.imgur.com/XGmDn43.jpg) 
 # How to upload your image
 
 ...
